@@ -1,0 +1,6 @@
+{
+  "name": "86-Day Transformation Dashboard",
+  "description": "A premium, dark-themed, automated CEO performance dashboard for tracking your 86-day transformation across Trading, Content, Fitness, and Discipline, complete with an interactive spreadsheet simulator and a copyable Google Sheets step-by-step formula guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
